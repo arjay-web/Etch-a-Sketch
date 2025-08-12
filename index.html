@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etch-a-Sketch</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cabin+Sketch:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>Etch-a-Sketch</h1>
+        <div class="main"></div>
+
+        <div class="controlPanel">
+            <p class="gridSizeValue"></p>
+            <input id="grid" type="range" min="1" max="100" value="16">
+            <button id="reset">Reset</button>
+            <select id="selectColor">
+                <option selected value="#F4D35E">default</option>
+                <option value="black">black</option>
+                <option value="gray">gray</option>
+                <option value="white">white</option>
+            </select>
+        </div>
+        <p class="githubLink">Code by <a href="https://github.com/arjay-web/Etch-a-Sketch">arjay-web</a></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
