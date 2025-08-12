@@ -11,8 +11,8 @@ A fun, interactive drawing game built with HTML, CSS, and JavaScript — inspire
 - Color change functionality  
 
 ## 🛠️ Built With
-- **HTML5** – Structure of the page  
-- **CSS3** – Styling and layout (Flexbox/Grid)  
+- **HTML** – Structure of the page  
+- **CSS** – Styling and layout (Flexbox)  
 - **JavaScript (ES6)** – Event handling and DOM manipulation  
 
 ## 📸 Screenshot 
